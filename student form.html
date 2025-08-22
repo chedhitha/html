@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Enrollment Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+  }
+  form {
+    background: rgb(196, 218, 216);
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  label {
+    display: block;
+    margin: 10px;
+  }
+  
+ 
+</style>
+</head>
+<body>
+
+<form>
+  <h2>Student Enrollment</h2>
+
+  <label for="name">Student Name:</label>
+  <input type="text" id="name" name="studentName" required>
+
+  <label for="roll">Roll No:</label>
+  <input type="text" id="roll" name="rollNo" required>
+
+  <label>Courses:</label>
+  <label><input type="checkbox" name="course" value="wt">WT</label>
+  <label><input type="checkbox" name="course" value="python">python</label>
+  <label><input type="checkbox" name="course" value="java">java</label>
+
+  <label>Mode of Study:</label>
+  <label><input type="radio" name="mode" value="Online" required>Online</label>
+  <label><input type="radio" name="mode" value="Offline">Offline</label>
+  <label><input type="radio" name="mode" value="Hybrid">Hybrid</label>
+
+  <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

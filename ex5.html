@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f1b3d;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h2 {
+      font-size: 24px;
+    }
+
+    .create-btn {
+      background: #28a745;
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .table-container {
+      margin-top: 20px;
+      background: #142850;
+      border-radius: 10px;
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background: #1b2a5a;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+
+    tr {
+      border-bottom: 1px solid #243b73;
+    }
+
+    tr:hover {
+      background: #1b2a5a;
+    }
+
+    td img {
+      width: 50px;
+      height: 50px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .edit-btn {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      margin-right: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .delete-btn {
+      background: #dc3545;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .rating {
+      color: gold;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Product - <strong>Management</strong></h2>
+  <button class="create-btn">Create Product</button>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Image</th>
+          <th>Title</th>
+          <th>Subtitle</th>
+          <th>Price($)</th>
+          <th>Rating</th>
+          <th>API</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><img src="white.webp" alt="Product"></td>
+          <td><a href="#">Trainers</a></td>
+          <td>Trainers in White</td>
+          <td style="color: lightgreen;">76</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><img src="blue.webp" alt="Product"></td>
+          <td><a href="#">Boots</a></td>
+          <td>Trainers in Blue</td>
+          <td style="color: lightgreen;">45</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><img src="white.webp" alt="Product"></td>
+          <td><a href="#">Flat sandals</a></td>
+          <td>Trainers in White</td>
+          <td style="color: lightgreen;">55</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><img src="white.webp" alt="Product"></td>
+          <td><a href="#">Trainers</a></td>
+          <td>Trainers in White</td>
+          <td style="color: lightgreen;">76</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><img src="blue.webp" alt="Product"></td>
+          <td><a href="#">Boots</a></td>
+          <td>Trainers in Blue</td>
+          <td style="color: lightgreen;">45</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td><img src="white.webp" alt="Product"></td>
+          <td><a href="#">Flat sandals</a></td>
+          <td>Trainers in White</td>
+          <td style="color: lightgreen;">55</td>
+          <td><span class="rating">4.6 ★</span></td>
+          <td><button class="edit-btn">Edit</button><button class="delete-btn">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>

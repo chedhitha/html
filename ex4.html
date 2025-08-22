@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6f7;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+    table {
+      border-collapse: collapse;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 15px 18px;
+      text-align: center;
+    }
+
+    /* top header row */
+    .plan {
+      background: linear-gradient(#8dc63f, #6eb12e);
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    /* first column (features) */
+    .feature {
+      background: #e9f6d9;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    /* price cells */
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #7cc242;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr>
+      <th></th>
+      <th class="plan">Smart Starter</th>
+      <th class="plan">Smart Medium</th>
+      <th class="plan">Smart Business</th>
+      <th class="plan">Smart Deluxe</th>
+    </tr>
+    <tr>
+      <td class="feature">Storage Space</td>
+      <td>512 MB</td><td>1 GB</td><td>2 GB</td><td>4 GB</td>
+    </tr>
+    <tr>
+      <td class="feature">Bandwidth</td>
+      <td>50 GB</td><td>100 GB</td><td>150 GB</td><td>Unlimited</td>
+    </tr>
+    <tr>
+      <td class="feature">MySQL Databases</td>
+      <td>Unlimited</td><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td>
+    </tr>
+    <tr>
+      <td class="feature">Setup</td>
+      <td>19.90 $</td><td>12.90 $</td><td>Free</td><td>Free</td>
+    </tr>
+    <tr>
+      <td class="feature">PHP 5</td>
+      <td>✓</td><td>✓</td><td>✓</td><td>✓</td>
+    </tr>
+    <tr>
+      <td class="feature">Ruby on Rails</td>
+      <td>✗</td><td>✓</td><td>✓</td><td>✓</td>
+    </tr>
+    <tr>
+      <td class="feature">Price per month</td>
+      <td class="price">$2.90</td>
+      <td class="price">$5.90</td>
+      <td class="price">$9.90</td>
+      <td class="price">$14.90</td>
+    </tr>
+  </table>
+</body>
+</html>
